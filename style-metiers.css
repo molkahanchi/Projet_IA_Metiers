@@ -1,0 +1,87 @@
+/* Feuille commune aux trois pages de catégories */
+* { box-sizing: border-box; }
+html {  }
+body { margin: 0; background: #f6f7f4; color: #172b3a; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; }
+a { text-decoration: none; }
+.menu { min-height: 72px; padding: 10px max(6vw, 24px); background: white; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.marque { color: #172b3a; font-size: 24px; font-weight: 900; }
+.marque span { color: #c47e50; }
+.liens { display: flex; flex-wrap: wrap; gap: 26px; }
+.liens a { color: #64737b; font-size: 13px; font-weight: 700; transition: color .2s; }
+.liens a:hover { color: #c47e50; }
+.banniere { position: relative; overflow: hidden; color: white; padding: 95px 0 100px; background: linear-gradient(115deg, #183746, #28596a); }
+.contenu-banniere { position: relative; z-index: 1; }
+.banniere h1 { max-width: 800px; font-size: 42px; line-height: 1.08; letter-spacing: -2px; margin: 0 0 22px; animation: appear .8s ease both; }
+.banniere p:not(.petit-titre) { max-width: 650px; color: #d3e0e1; font-size: 17px; }
+.petit-titre { color: #d79a6b; font-size: 11px; font-weight: 800; letter-spacing: 2px; margin-bottom: 14px; }
+.lien-banniere { display: inline-block; margin-top: 22px; color: white; font-weight: 700; font-size: 13px; border-bottom: 1px solid #d79a6b; padding-bottom: 6px; }
+.lien-banniere span { margin-left: 12px; }
+.decoration { position: absolute; right: 12%; top: 15px; font-size: 230px; color: rgba(210,235,225,.1); animation: rotate-slow 28s linear infinite; }
+.contenu { padding-top: 75px; padding-bottom: 80px; }
+.section { margin-bottom: 95px; }
+.presentation { display: grid; grid-template-columns: .8fr 1.5fr; gap: 8%; }
+.titre-section h2, .texte-competences h2 { font-size: 42px; line-height: 1.15; letter-spacing: -1.5px; }
+.titre-section h2 span, .texte-competences h2 span { color: #598879; }
+.texte-presentation { color: #667784; }
+.grille-tech { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
+.carte-tech { background: white; padding: 20px; border-radius: 6px; border-top: 3px solid #78a894; transition: transform .25s, box-shadow .25s; }
+.carte-tech:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(31,61,68,.09); }
+.carte-tech h3 { font-size: 15px; color: #172b3a; }
+.carte-tech p { font-size: 12px; margin: 0; }
+.ligne-titre { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 28px; }
+.ligne-titre h2 { font-size: 42px; margin: 0; letter-spacing: -1px; }
+.note { max-width: 300px; color: #667784; font-size: 13px; }
+.grille-metiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.carte-metier { min-height: 255px; background: white; border: 1px solid #e8ece8; padding: 25px; border-radius: 6px; transition: transform .3s, box-shadow .3s; }
+.carte-metier:hover { transform: translateY(-7px) scale(1.01); box-shadow: 0 16px 30px rgba(31,61,68,.1); }
+.numero-metier { display: inline-block; color: #b77a53; font-size: 12px; font-weight: 800; margin-bottom: 20px; }
+.carte-metier h3 { font-size: 21px; line-height: 1.25; }
+.carte-metier p { color: #667784; font-size: 13px; }
+.impact { display: inline-block; background: #edf3ef; color: #477262; border-radius: 20px; padding: 5px 10px; font-size: 10px; font-weight: 700; }
+.competences { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; padding: 45px; background: #e0ece5; border-radius: 8px; }
+.texte-competences p:not(.petit-titre) { color: #60746f; font-size: 14px; }
+.liste-competences { background: white; border-radius: 6px; padding: 28px; }
+.liste-competences h3 { font-size: 18px; }
+.liste-competences ul { padding-left: 20px; margin-bottom: 0; }
+.liste-competences li { padding: 8px 0; color: #53666b; font-size: 13px; border-bottom: 1px solid #edf0ed; }
+.liste-competences li:last-child { border: 0; }
+.bloc-video { display: grid; grid-template-columns: minmax(0, 1.5fr) 1fr; gap: 30px; align-items: center; }
+.cadre-video { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; background: #183746; }
+.cadre-video iframe { position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: 100%; height: 100%; border: 0; }
+.bloc-video > p { color: #667784; font-size: 14px; }
+.pied { background: #142e3d; color: white; padding: 32px max(6vw, 24px); display: flex; justify-content: space-between; align-items: center; gap: 25px; flex-wrap: wrap; }
+.pied p { color: #aabbbd; font-size: 12px; margin: 8px 0 0; }
+.logo { color: white; font-weight: 800; letter-spacing: 2px; }
+.logo span { color: #e99b65; }
+.liens-pied { display: flex; flex-wrap: wrap; gap: 20px; }
+.liens-pied a { color: #d8e3e2; font-size: 12px; }
+.liens-pied a:hover { color: #e99b65; }
+.theme-menace .banniere { background: linear-gradient(115deg, #49343a, #8b594f); }
+.theme-menace .carte-tech { border-top-color: #c47b68; }
+.theme-transformation .banniere { background: linear-gradient(115deg, #183746, #28596a); }
+.theme-nouveau .banniere { background: linear-gradient(115deg, #24483c, #4e8068); }
+.theme-nouveau .carte-tech { border-top-color: #6b9a79; }
+@keyframes appear { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes rotate-slow { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+
+/* Tablettes */
+@media screen and (max-width: 900px) {
+    .presentation { grid-template-columns: 1fr; gap: 15px; }
+    .grille-metiers { grid-template-columns: repeat(2, 1fr); }
+    .grille-tech { grid-template-columns: repeat(2, 1fr); }
+    .competences { grid-template-columns: 1fr; }
+}
+/* Mobiles */
+@media screen and (max-width: 600px) {
+    .menu { align-items: flex-start; flex-direction: column; }
+    .liens { gap: 10px 15px; }
+    .liens a { font-size: 11px; }
+    .banniere { padding: 70px 0; }
+    .banniere h1 { letter-spacing: -1px; }
+    .decoration { right: -80px; top: 80px; }
+    .grille-tech, .grille-metiers { grid-template-columns: 1fr; }
+    .ligne-titre { align-items: flex-start; flex-direction: column; }
+    .competences { padding: 25px; }
+    .bloc-video { grid-template-columns: 1fr; }
+    .pied { align-items: flex-start; flex-direction: column; }
+}
